@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity - CrowdStrike Research</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f0f2f5; color: #333; line-height: 1.8; }
+        header { background-color: #1F4E79; color: white; text-align: center; padding: 40px 20px; }
+        header h1 { font-size: 32px; margin-bottom: 10px; }
+        header p { font-size: 18px; margin-bottom: 15px; }
+        button { background-color: #ff9900; color: white; border: none; padding: 12px 20px; margin: 5px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+        button:hover { background-color: #e68a00; }
+        nav { text-align: center; padding: 15px; background-color: white; }
+        main { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+        .card { background-color: white; padding: 25px; margin-bottom: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .card h2 { color: #1F4E79; margin-bottom: 12px; }
+        .card ul { padding-left: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        table th, table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        table th { background-color: #1F4E79; color: white; }
+        footer { text-align: center; padding: 20px; background-color: #1F4E79; color: white; }
+        #welcomeMsg { color: #ffdd88; font-weight: bold; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cybersecurity in the Modern World</h1>
+        <p>A Research Page about CrowdStrike Company</p>
+        <button id="welcomeBtn">Click for Welcome Message 👋</button>
+        <p id="welcomeMsg"></p>
+    </header>
+    <nav>
+        <button id="colorBtn">Change Background Color</button>
+        <button id="toggleBtn">Show / Hide SWOT Section</button>
+    </nav>
+    <main>
+        <section class="card">
+            <h2>Introduction</h2>
+            <p>CrowdStrike is an American cybersecurity company founded in 2011. It provides cloud-based protection against hackers and cyber-attacks using Artificial Intelligence through its famous Falcon Platform.</p>
+        </section>
+        <section class="card">
+            <h2>Why Cybersecurity is Important?</h2>
+            <ul>
+                <li>Protects companies data from hackers</li>
+                <li>Protects banks and governments systems</li>
+                <li>Reduces financial losses from cyber-attacks</li>
+            </ul>
+        </section>
+        <section class="card" id="swotSection">
+            <h2>SWOT Analysis</h2>
+            <table>
+                <tr><th>Strengths</th><th>Weaknesses</th></tr>
+                <tr><td>Strong AI technology</td><td>High prices</td></tr>
+                <tr><td>Trusted by global companies</td><td>Depends on one main product</td></tr>
+                <tr><th>Opportunities</th><th>Threats</th></tr>
+                <tr><td>Growing demand for security</td><td>Strong competitors like Microsoft</td></tr>
+                <tr><td>Expansion in Middle East</td><td>Rapid changes in hacking</td></tr>
+            </table>
+        </section>
+        <section class="card">
+            <h2>Conclusion</h2>
+            <p>CrowdStrike is a strong company with a great future because the world needs more cybersecurity every day.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Made by Student | Final Task - Web Page Design</p>
+    </footer>
+    <script>
+        document.getElementById("welcomeBtn").onclick = function() {
+            document.getElementById("welcomeMsg").textContent = "Welcome to my research page! Thank you for visiting 👋";
+            alert("Welcome to my Cybersecurity Research Page!");
+        };
+        let isDark = false;
+        document.getElementById("colorBtn").onclick = function() {
+            if (isDark == false) {
+                document.body.style.backgroundColor = "#2c3e50";
+                isDark = true;
+            } else {
+                document.body.style.backgroundColor = "#f0f2f5";
+                isDark = false;
+            }
+        };
+        document.getElementById("toggleBtn").onclick = function() {
+            let section = document.getElementById("swotSection");
+            if (section.style.display == "none") {
+                section.style.display = "block";
+            } else {
+                section.style.display = "none";
+            }
+        };
+    </script>
+</body>
+                                                                                         </html>
